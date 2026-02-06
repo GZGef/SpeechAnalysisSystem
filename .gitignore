@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Данные
+data/raw/
+data/processed/
+data/results/
+*.wav
+*.mp3
+*.ogg
+*.tar
+*.zip
+
+# Модели и кэш
+pretrained_model_lang_id/
+*.pkl
+*.joblib
+.huggingface/
+.cache/
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи и отчеты
+*.log
+*.html
+*.pdf
+*.csv
+*.json
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Тестовые файлы
+test_*.wav
+test_*.mp3
+converted*.wav
