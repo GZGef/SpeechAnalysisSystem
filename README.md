@@ -167,15 +167,15 @@ print(f"Язык: {language}, Уверенность: {confidence:.3f}")
 **Результаты:**
 
 <p align="center">
-  <img src="docs/images/mfcc_visualization.png" width="600" alt="MFCC визуализация">
+  <img src="docs/images/spectrogram.png" width="600" alt="Спектрограмма">
   <br>
-  <em>Визуализация MFCC для аудиофайла</em>
+  <em>Спектрограмма аудиофайла</em>
 </p>
 
 <p align="center">
-  <img src="docs/images/language_classification.png" width="600" alt="Классификация языка">
+  <img src="docs/images/amplitude_distribution.png" width="600" alt="Распределение амплитуд">
   <br>
-  <em>Результаты классификации языка</em>
+  <em>Распределение амплитуд аудиосигнала</em>
 </p>
 
 ### 2. Сравнение TTS систем
@@ -267,6 +267,12 @@ visualizer.plot_results(audio, normalized_audio, original_metrics, final_metrics
   <img src="docs/images/volume_metrics.png" width="800" alt="Метрики громкости">
   <br>
   <em>Изменение метрик громкости на этапах обработки</em>
+</p>
+
+<p align="center">
+  <img src="docs/images/parameter_comparison.png" width="800" alt="Сравнение параметров">
+  <br>
+  <em>Сравнение различных параметров обработки</em>
 </p>
 
 **Этапы обработки:**

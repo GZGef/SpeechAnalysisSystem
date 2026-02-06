@@ -210,13 +210,13 @@ class ReportGenerator:
                         <th>Победитель</th>
                         <th>Значение</th>
                     </tr>
-                    {"".join([f"""
+                    {"".join([f'''
                     <tr>
                         <td>{metric}</td>
                         <td class="winner">{winner}</td>
                         <td class="winner metric-value">{results[winner][metric]:.4f}</td>
                     </tr>
-                    """ for metric, winner in winners.items()])}
+                    ''' for metric, winner in winners.items()])}
                 </table>
                 
                 <div class="metric-info">
